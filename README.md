@@ -1,2 +1,3 @@
 # codealpha_tasks
-1. Hangman game
+Task 1 - Hangman game
+Task 3 - Basic Chatbot
