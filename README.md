@@ -1,2 +1,2 @@
 # codealpha_tasks
-My first repository on GitHub
+1. Hangman game
