@@ -1,3 +1,3 @@
-# codealpha_tasks
-Task 1 - Hangman game (hangman.py)
-Task 3 - Basic Chatbot (basic_chatbot.py)
+# python_tasks
+1. Hangman game (hangman.py)
+2. Basic Chatbot (basic_chatbot.py)
